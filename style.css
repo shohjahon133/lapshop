@@ -1,0 +1,14 @@
+#cards:hover{
+transform:translateY(-10px);
+
+
+}
+#cards{
+    transition: transform 0.7s ease;
+}
+#navbar{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
