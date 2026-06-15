@@ -12,3 +12,31 @@ transform:translateY(-10px);
     width: 100%;
     z-index: 1000;
 }
+
+#cards img{
+    width: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 768px){
+
+    header{
+        height: 300px !important;
+    }
+
+    h1{
+        font-size: 28px;
+    }
+
+    .card{
+        margin-bottom: 15px;
+    }
+
+    .navbar-brand{
+        font-size: 20px;
+    }
+
+    .btn{
+        width: 100%;
+    }
+}
