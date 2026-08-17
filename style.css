@@ -1,17 +1,10 @@
-nav{
+nav {
     background-color: #333;
     color: #fff;
     padding: 10px 20px;
 }
-#cards:hover{
-transform:translateY(-10px);
 
-
-}
-#cards{
-    transition: transform 0.7s ease;
-}
-#navbar{
+#navbar {
     position: fixed;
     top: 0;
     width: 100%;
@@ -19,30 +12,133 @@ transform:translateY(-10px);
     height: 80px;
 }
 
-#cards img{
+header {
     width: 100%;
+    height: 900px;
+}
+
+header img {
+    width: 100%;
+    height: 100%;
     object-fit: cover;
 }
 
-@media (max-width: 768px){
+#cards {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
 
-    header{
-        height: 300px !important;
+#cards:hover {
+    transform: translateY(-8px);
+}
+
+#cards .card {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.3s ease;
+}
+
+#cards .card:hover {
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+#cards iframe {
+    width: 100%;
+    height: 390px;
+    border: none;
+    border-radius: 10px;
+}
+
+#cards .card-title {
+    font-weight: 700;
+}
+
+#cards .card-text {
+    min-height: 45px;
+    margin: 15px 0;
+    color: #555;
+}
+
+#cards a {
+    width: 100%;
+    height: 40px;
+    display: block;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 5px;
+    text-decoration: none;
+    background-color: #007bff;
+    transition: 0.25s;
+}
+
+#cards a:hover {
+    background-color: #0056d6;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    header {
+        height: 300px;
     }
 
-    h1{
+    h1 {
         font-size: 28px;
     }
 
-    .card{
+    .card {
         margin-bottom: 15px;
     }
 
-    .navbar-brand{
-        font-size: 20px;
+    #navbar {
+        height: auto;
+        min-height: 65px;
+        padding: 8px 10px !important;
     }
 
-    .btn{
-        width: 100%;
+    #navbar .container {
+        padding: 0 5px;
+    }
+
+    #navbar .d-flex {
+        gap: 4px !important;
+        flex-wrap: nowrap;
+    }
+
+    #navbar .btn {
+        width: auto !important;
+        height: 36px;
+        padding: 5px 7px !important;
+        font-size: 10px;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 480px) {
+    #navbar {
+        min-height: 60px;
+        padding: 7px 5px !important;
+    }
+
+    .navbar-brand {
+        font-size: 15px;
+    }
+
+    #navbar .btn {
+        height: 33px;
+        padding: 4px 5px !important;
+        font-size: 9px;
+    }
+
+    #cards iframe {
+        height: 320px;
+    }
+
+    #cards .card-title {
+        font-size: 18px;
+    }
+
+    #cards .card-text {
+        font-size: 14px;
     }
 }
